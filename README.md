@@ -2,7 +2,7 @@
  
 <!-- 🎬 HERO CINEMATIC INTRO -->
 <img src="./hero.svg?v=1" alt="Hi, I'm Sanchit Thakur — Data Science & AI Engineer" width="100%"/>
-
+ 
 <br/><br/>
 
 <!-- 🍃 TEAM 7 CHIBI DANCE --> 
