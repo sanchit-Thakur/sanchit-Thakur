@@ -13,7 +13,7 @@
 <!-- 🍥 MY NINJA WAY -->
 <img src="./ninja-way.svg?v=1" alt="My ninja way — what I build" width="100%"/>
 
-<br/><br/>
+<br/><br/> 
 
 <!-- 🔦 JUTSU ARSENAL -->
 <img src="./jutsu-stack.svg?v=1" alt="Jutsu arsenal — my tech stack" width="100%"/>
